@@ -96,6 +96,12 @@ Yes. Botelix uses the native WooCommerce cart fees API and declares full compati
 4. Product editor, General tab: the Deposit Return Scheme fields (scheme override, packaging container, container units).
 5. Settings under WooCommerce > Deposit Return (DRS): enable switch, default scheme, cross-border matching, export exemption and the Polish scheme's label, notice and statutory rates.
 
+== Privacy ==
+
+Botelix stores its settings and per-product packaging and deposit fields in your WordPress database and adds a deposit fee to the cart; it stores no personal data, sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/botelix/privacy/](https://plogins.com/botelix/privacy/)
+
 == Changelog ==
 
 = 1.5.1 =
