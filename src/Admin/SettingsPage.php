@@ -27,6 +27,7 @@ final class SettingsPage implements HasHooks
         add_action('admin_menu', [$this, 'registerMenu']);
         add_filter('plugin_action_links_' . plugin_basename(\Botelix\PLUGIN_FILE), [$this, 'actionLinks']);
         add_action('admin_init', [$this, 'registerSettings']);
+        add_action('admin_init', [$this, 'addPrivacyPolicyContent']);
         // options.php checks manage_options unless the group says otherwise.
         add_filter('option_page_capability_' . self::PAGE_SLUG, static fn (): string => 'manage_woocommerce');
     }
@@ -286,5 +287,24 @@ final class SettingsPage implements HasHooks
             <?php endif; ?>
         </div>
         <?php
+    }
+
+    /**
+     * Adds a pointer to the plugin's privacy notice to the Privacy Policy guide.
+     */
+    public function addPrivacyPolicyContent(): void
+    {
+        if (! function_exists('wp_add_privacy_policy_content')) {
+            return;
+        }
+
+        wp_add_privacy_policy_content(
+            'Botelix - Deposit Return Scheme (Pfand, SGR, Kaucja, Zaloh)',
+            wp_kses_post(wpautop(sprintf(
+                /* translators: %s: link to the privacy notice */
+                __('What this plugin stores and sends is described at %s.', 'botelix'),
+                '<a href="https://plogins.com/botelix/privacy/">plogins.com/botelix/privacy/</a>',
+            ))),
+        );
     }
 }
