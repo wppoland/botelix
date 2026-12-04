@@ -4,7 +4,7 @@ Tags: woocommerce, deposit return, pfand, sgr, kaucja
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.5.1
+Stable tag: 1.5.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,11 +98,14 @@ Yes. Botelix uses the native WooCommerce cart fees API and declares full compati
 
 == Privacy ==
 
-Botelix stores its settings and per-product packaging and deposit fields in your WordPress database and adds a deposit fee to the cart; it stores no personal data, sets no cookies and sends no data off-site.
+Botelix stores its settings and per-product packaging and deposit fields in your WordPress database and adds a deposit fee to the cart; it stores no personal data, sets no cookies and sends no data off-site. Deleting the plugin removes the `botelix_settings` option. The packaging and deposit fields you set on products (the `_botelix_*` product meta) are your own store configuration and stay in the database. Deposits already charged stay on orders as fee lines.
 
 Full details: [plogins.com/botelix/privacy/](https://plogins.com/botelix/privacy/)
 
 == Changelog ==
+
+= 1.5.2 =
+* Fixed: the readme and privacy notes now say that the packaging and deposit fields you set on products stay in the database after the plugin is deleted.
 
 = 1.5.1 =
 * Plugins list shows a shortcut to the settings screen.
