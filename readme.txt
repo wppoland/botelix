@@ -57,7 +57,7 @@ Key capabilities:
 * **Source code** - [github.com/wppoland/botelix](https://github.com/wppoland/botelix)
 * **Bug reports and feature requests** - [GitHub issues](https://github.com/wppoland/botelix/issues)
 
-Reporting a security issue: email hello@wppoland.com under our coordinated disclosure policy. We confirm within two business days, assess within five, and patch a critical issue within seven days of confirming it.
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
 
 == Translations ==
 
